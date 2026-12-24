@@ -16,7 +16,7 @@ Two end-to-end supervised learning pipelines, submitted as the midterm project:
   parameters using the Auction Verification dataset.
   Best model: Random Forest, R²=0.991, RMSE=1,078s.
 
-Each task compares four models evaluated via 10-fold cross-validation and tuned with GridSearchCV.
+Each task compares three tuned models (plus a Linear Regression baseline for the regression task), evaluated with 10-fold cross-validation and tuned with GridSearchCV (5-fold for SVR).
 
 ## Repository structure
 ```
@@ -52,4 +52,4 @@ See `requirements.txt`. Key dependencies: `pandas`, `numpy`, `scipy`, `scikit-le
 
 ## Report
 
-- **Report:** [reports/report.pdf](reports/report.pdf) - the midterm write-up covering both pipelines and all eight models
+- **Report:** [reports/report.pdf](reports/report.pdf) - the midterm write-up covering both pipelines and all seven models
