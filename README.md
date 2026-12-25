@@ -1,4 +1,4 @@
-# Machine Learning Classification & Regression (scikit-learn)
+# Classification & Regression Pipelines (scikit-learn)
 
 **Try it:** [Run it in Google Colab](https://colab.research.google.com/github/rayar93/ml-classification-regression-sklearn/blob/main/notebooks/midterm_project.ipynb)
 
@@ -49,6 +49,13 @@ Open `notebooks/midterm_project.ipynb` in VSCode or JupyterLab and run all cells
 ## Requirements
 
 See `requirements.txt`. Key dependencies: `pandas`, `numpy`, `scipy`, `scikit-learn`, `matplotlib`, `joblib`.
+
+## Data
+
+Both datasets are redistributed from the UCI Machine Learning Repository under Creative Commons Attribution 4.0 International (CC BY 4.0):
+
+- **Student Performance on an Entrance Examination (CEE)** - Prof. Jiten Hazarika (2018), [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/582/student+performance+on+an+entrance+examination).
+- **Auction Verification** - Elaheh Ordoni, Jakob Bach, and Ann-Katrin Fleck (2022), [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/713/auction+verification).
 
 ## Report
 
